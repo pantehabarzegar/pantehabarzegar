@@ -1,0 +1,110 @@
+<h1 align="left">Hey 👋 I'm Panteha Barzegar</h1>
+
+###
+
+<p align="left">Full-stack Web Developer | Physics Background | AI Enthusiast | Sulzbach, Germany</p>
+
+###
+
+<h2 align="left">About Me</h2>
+
+<p align="left">
+✨ Creating interactive and scalable web applications since 2021<br>
+📚 Currently learning and experimenting with AI APIs and ChatGPT automation<br>
+🎯 Goals: Build innovative, user-centric applications that bridge science and technology<br>
+🎲 Fun fact: I integrate physics simulations and AI explorations into web projects
+</p>
+
+###
+
+<h2 align="left">Technical Skills</h2>
+
+<div align="left">
+  <!-- Frontend -->
+  <strong>Frontend:</strong>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="Next.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="30" alt="Redux"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" height="30" alt="TailwindCSS"/>
+</div>
+
+<div align="left">
+  <!-- Backend & Tools -->
+  <strong>Backend & Tools:</strong>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="NPM"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" height="30" alt="Vite"/>
+</div>
+
+<div align="left">
+  <!-- Graphics & Visualization -->
+  <strong>Graphics & Visualization:</strong>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="30" alt="Three.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React Three Fiber"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canvas/canvas-original.svg" height="30" alt="Canvas API"/>
+</div>
+
+<div align="left">
+  <!-- Scientific & AI -->
+  <strong>Scientific & AI:</strong> Fourier Series, Quantum Logic, Spherical & Hyperbolic Geometry, LabView, AI APIs, ChatGPT Automation
+</div>
+
+###
+
+<h2 align="left">Work Experience</h2>
+
+<p align="left">
+<strong>Technical Assistant</strong> – Löwenstein Medical SE & Co. KG | Sulzbach, Germany (2024 – 2025)<br>
+- Built custom web applications with React & TypeScript to replace Excel tools<br>
+- Developed responsive dashboards for real-time device data access<br>
+- Improved engineering & IT communication by 30%, saving 5+ hours/week
+</p>
+
+<p align="left">
+<strong>Freelance Full-Stack Developer</strong> | Remote (2021 – Present)<br>
+- Developed e-commerce platforms & analytics dashboards<br>
+- Implemented features like lazy loading, dynamic routing, reusable components<br>
+- Improved page load speed by 45% and increased online sales
+</p>
+
+<p align="left">
+<strong>STEM Educator & Curriculum Developer</strong> – NODET & Private Schools, Iran (2010 – 2017)<br>
+- Taught advanced math, physics, and astronomy using project-based methods<br>
+- Developed interdisciplinary curricula with visual simulations<br>
+- Recognized as Outstanding Teacher; students excelled in national exams
+</p>
+
+###
+
+<h2 align="left">Highlighted Projects</h2>
+
+<p align="left">
+- <strong>Fourier Series Visualizer:</strong> Animated waveform visualization using Canvas API + React<br>
+- <strong>Relativity Tunnel Simulation:</strong> Length contraction simulation based on Einstein's thought experiments<br>
+- <strong>Lissajous Curve Explorer:</strong> 3D harmonic motion simulator with React Three Fiber<br>
+- <strong>3D Portfolio Cube:</strong> Interactive portfolio experience built with HTML/CSS/JS<br>
+- <strong>Quantum Computing Explorations:</strong> Using Qiskit & Pennylane to explore qubit states and quantum algorithms<br>
+- <strong>AI Automation Projects:</strong> ChatGPT API integration, custom AI workflows, and intelligent simulations
+</p>
+
+###
+
+<h2 align="left">Education</h2>
+
+<p align="left">
+B.Sc. in Physics – K. N. Toosi University of Technology, Tehran (2008 – 2014)<br>
+Focus: Solid-State Physics
+</p>
+
+###
+
+<h2 align="left">Languages</h2>
+
+<p align="left">
+German (Fluent) | English (Professional) | Persian (Native)
+</p>
